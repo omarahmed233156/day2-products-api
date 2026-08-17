@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 25000,
+      "category": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Phone",
+      "price": 15000,
+      "category": "Electronics"
+    },
+    {
+      "id": 3,
+      "name": "Headphones",
+      "price": 2000,
+      "category": "Accessories"
+    },
+    {
+      "id": 5,
+      "name": "Keyboard",
+      "price": 1500,
+      "category": "Accessories"
+    },
+    {
+      "id": 6,
+      "name": "Mouse",
+      "price": 800,
+      "category": "Accessories"
+    },
+    {
+      "id": 7,
+      "name": "Tablet",
+      "price": 10000,
+      "category": "Electronics"
+    },
+    {
+      "id": 8,
+      "name": "Monitor",
+      "price": 7000,
+      "category": "Electronics"
+    },
+    {
+      "id": 9,
+      "name": "USB Cable",
+      "price": 300,
+      "category": "Accessories"
+    },
+    {
+      "id": 10,
+      "name": "Power Bank",
+      "price": 1200,
+      "category": "Accessories"
+    },
+    {
+      "id": 11,
+      "name": "Printer",
+      "price": 6000,
+      "category": "Electronics"
+    },
+    {
+      "id": 12,
+      "name": "webcam",
+      "price": 2500,
+      "category": "Accessories"
+    }
+  ]
+}
